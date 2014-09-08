@@ -5,5 +5,8 @@
 
 [Paul Melton](https://github.com/SCCapstone/ErlangRouters/wiki/Paul-Melton)
 
-[Davis Alexander](https://github.com/SCCapstone/ErlangRouters/wiki/Davis-Alexander)
+[Graham Brooker](https://github.com/SCCapstone/ErlangRouters/wiki/Graham-Brooker)
 
+[George Akhvlediani](https://github.com/SCCapstone/ErlangRouters/wiki/George-Akhvlediani)
+
+[Davis Alexander](https://github.com/SCCapstone/ErlangRouters/wiki/Davis-Alexander)
