@@ -1,0 +1,2 @@
+# Log 1 9/11/14
+This is my first log and there isn't much to report except that my group has now met twice.  Once last Friday and today where we discussed what time we can meet with Professor Vidal.  Thursdays at 6pm is our regular meeting times for discussion.  We have emailed our customer and he is currently in Germany and will get back with us when he returns to the US.  He told us to start checking out Erlang and I have tried some basic Erlang tutorials and plan on checking out some more.
