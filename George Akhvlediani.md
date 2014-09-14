@@ -1,3 +1,8 @@
+### **[Log Entry #3]** September 11th, 2014;
+Had a short meeting today in the Library, discussed the next steps we need to take, particularly getting a meeting with the client.
+
+***
+
 ### **[Log Entry #2]** September 10th, 2014;
 Installed GitHub and Erlang on home workstation. Group agreed to meet to discuss client and milestones on thursday 9/11.
 
