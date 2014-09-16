@@ -3,7 +3,7 @@ Met with Drew, our client/mentor, for the first time today. In this meeting, we 
 * How to get acclimated with Erlang
 * The state of Erlang as a language
 * What the first leg of this project will focus on (learning Erlang, version control, learning best practices for documentation and testing with Erlang)
-* The overall purpose of the project: to create an applet that will manage and maintain load balancing across multiple computing resources *
+* The overall purpose of the project: to create an applet that will manage and maintain load balancing across multiple computing resources* 
 Overall, thought the first meeting with Drew was very successful. He was added to our repo under his request so he can provide guidance whenever need be. Now that we have met with our client, our group meeting this Thursday at 6 will focus on completing Milestone 4.  
 
 ### 9/14/2014
