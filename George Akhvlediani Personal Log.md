@@ -1,3 +1,8 @@
+####  **[Log Entry #5]** September 16th, 2014;
+We met with our client, discussing the means and challenges of this project. He detailed aspects of the project, affiliated resources, and suggestions for documentation. We agreed to create the project description collaboratively on Github (using Markdown) to begin to familiarize ourselves with the framework. We will start on this during our next meeting, after we've had a few moments to research.
+
+***
+
 ####  **[Log Entry #4]** September 15th, 2014;
 We've negotiated a meeting with our client at 10 am tomorrow. His availability is limited, so we must take any mutual opportunity available, even if it means not all of us will meet with him. 
 
