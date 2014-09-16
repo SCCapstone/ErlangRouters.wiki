@@ -1,6 +1,5 @@
 
-
-### **[Log Entry #4]** September 15th, 2014;
+### ***[Log Entry #4]*** September 15th, 2014;
 We've negotiated a meeting with our client at 10 am tomorrow. His availability is limited, so we must take any mutual opportunity available, even if it means not all of us will meet with him. 
 
 ***
