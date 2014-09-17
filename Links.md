@@ -10,6 +10,7 @@ Build Tools
 * [Travis CI (Continuous Integration)](https://travis-ci.org)
 * [Dialyzer](http://www.erlang.org/doc/man/dialyzer.html) See also [typespecs](http://www.erlang.org/doc/reference_manual/typespec.html)
 * [Example makefile](https://github.com/NineFX/mini_s3/blob/master/Makefile)
+* [Semantic Versioning](http://semver.org)
 
 Testing
 =======
