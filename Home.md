@@ -1,4 +1,4 @@
-###  Welcome to the ErlangRouters wiki!
+#  Welcome to the ErlangRouters wiki!
 
 
 ## Personal Logs
@@ -7,3 +7,8 @@
 * [Graham Brooker](https://github.com/SCCapstone/ErlangRouters/wiki/Graham-Brooker)
 * [George Akhvlediani](https://github.com/SCCapstone/ErlangRouters/wiki/George-Akhvlediani)
 * [Davis Alexander](https://github.com/SCCapstone/ErlangRouters/wiki/Davis-Alexander)
+
+
+## Resources and Links
+
+* [Catch up](https://github.com/SCCapstone/ErlangRouters/wiki/Links)
