@@ -11,4 +11,4 @@
 
 ## Resources and Links
 
-* [Catch up](https://github.com/SCCapstone/ErlangRouters/wiki/Links)
+* [Link to more useful links](https://github.com/SCCapstone/ErlangRouters/wiki/Links)
