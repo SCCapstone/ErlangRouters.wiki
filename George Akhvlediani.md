@@ -1,3 +1,8 @@
+####  **[Log Entry #6]** September 18th, 2014;
+I have begun researching Erlang in preparation for out meeting. I've done some basic testing in the command line via $erl. I have Github installed on my Windows desktop, and am trying to figure out how to operate on my Linux machine. 
+
+***
+
 ####  **[Log Entry #5]** September 16th, 2014;
 We met with our client, discussing the means and challenges of this project. He detailed aspects of the project, affiliated resources, and suggestions for documentation. We agreed to create the project description collaboratively on Github (using Markdown) to begin to familiarize ourselves with the framework. We will start on this during our next meeting, after we've had a few moments to research.
 
