@@ -1,12 +1,11 @@
 ### 9/19/2014
-In our weekly meeting, we decided to divide and conquer some of the links that Drew shared with us:
+In our weekly meeting, we went through the links Drew provided and decided to divide and conquer them for our research. 
 Everybody- Learn you some Erlang, Rebar, example makefile 
 Davis- Travis
 George- Edoc
 Paul- Cowboy
 Graham- Semantic versioning, MQTT
-
-
+We also wrote our Project Description and posted it on the wiki. We plan to plow through Learn You Some Erlang and begin playing around with our own code in Erlang just to become accustomed to the language.
 
 ### 9/16/2014
 Met with Drew, our client/mentor, for the first time today. In this meeting, we discussed:
