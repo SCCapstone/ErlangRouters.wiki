@@ -1,3 +1,13 @@
+### 9/19/2014
+In our weekly meeting, we decided to divide and conquer some of the links that Drew shared with us:
+Everybody- Learn you some Erlang, Rebar, example makefile 
+Davis- Travis
+George- Edoc
+Paul- Cowboy
+Graham- Semantic versioning, MQTT
+
+
+
 ### 9/16/2014
 Met with Drew, our client/mentor, for the first time today. In this meeting, we discussed:
 * How to get acclimated with Erlang
