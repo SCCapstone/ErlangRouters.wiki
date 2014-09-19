@@ -1,4 +1,4 @@
-#2  Log 2 - 9/19/14
+# Log 2 - 9/19/14
 Earlier in the week my team met with our client.  I could not be there because I had class.
 We had our weekly meeting on Friday this week because we couldn't all meet on Thursday.  In this meeting we came up with our project description and decided on what each of us need to research for our next meeting.
 
