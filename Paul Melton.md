@@ -1,2 +1,6 @@
+#2  Log 2 - 9/19/14
+Earlier in the week my team met with our client.  I could not be there because I had class.
+We had our weekly meeting on Friday this week because we couldn't all meet on Thursday.  In this meeting we came up with our project description and decided on what each of us need to research for our next meeting.
+
 # Log 1 - 9/11/14
 This is my first log and there isn't much to report except that my group has now met twice.  Once last Friday and today where we discussed what time we can meet with Professor Vidal.  Thursdays at 6pm is our regular meeting times for discussion.  We have emailed our customer and he is currently in Germany and will get back with us when he returns to the US.  He told us to start checking out Erlang and I have tried some basic Erlang tutorials and plan on checking out some more.
