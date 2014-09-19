@@ -1,6 +1,10 @@
 #  Welcome to the ErlangRouters wiki!
 
 
+## Project Description
+
+* [Goals](https://github.com/SCCapstone/ErlangRouters/wiki/Project-Description)
+
 ## Personal Logs
 
 * [Paul Melton](https://github.com/SCCapstone/ErlangRouters/wiki/Paul-Melton)
