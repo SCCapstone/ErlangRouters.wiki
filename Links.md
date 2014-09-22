@@ -2,6 +2,7 @@ Essential Reading
 =================
 
 * [Learn You Some Erlang](http://learnyousomeerlang.com/content)
+* [Erlang Programming Rules](http://www.erlang.se/doc/programming_rules.shtml)
 
 Build Tools
 ===========
