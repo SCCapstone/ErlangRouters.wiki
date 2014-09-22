@@ -1,3 +1,8 @@
+####  **[Log Entry #7]** September 19th, 2014;
+We postponed our meeting to 4:30 Friday, today. We examined the various erlang utilities provided by our client, and doled our specific research goals for everyone in the group. I also drafted and initial project description, which would later be completely expanded and modified by our client. We now understand the project on a much finer level of detail. 
+
+***
+
 ####  **[Log Entry #6]** September 18th, 2014;
 I have begun researching Erlang in preparation for out meeting. I've done some basic testing in the command line via $erl. I have Github installed on my Windows desktop, and am trying to figure out how to operate on my Linux machine. 
 
