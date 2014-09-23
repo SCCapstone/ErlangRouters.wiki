@@ -1,7 +1,7 @@
 ## Sept 19, 2014
 
 * Contacted Drew (our client) for a better understanding of the project goals and deliverables.
-* Drew compiled our Project Description page on the wiki with what he'd like to achieve.
+* Drew compiled our [Project Description](https://github.com/SCCapstone/ErlangRouters/wiki/Project-Description) page on the wiki with what he'd like to achieve.
 * Research on hold - midterms this week (Sept 22-26) 
 
 ## Sept 16, 2014
