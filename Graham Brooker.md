@@ -1,3 +1,6 @@
+### 9/23/2014
+Spent close to three hours this evening reading through Learn You Some Erlang and some links Drew provided for us. Along with LYSE, I also got more comfortable with using Rebar and EUnit. I read through some documentation on MQTT, a lightweight, M2M, internet of things connectivity protocol. Overall, I'm starting to get a better feel for coding simple applications in Erlang.
+
 ### 9/19/2014
 In our weekly meeting, we went through the links Drew provided and decided to divide and conquer them for our research. 
 * Everybody- Learn you some Erlang, Rebar, example makefile 
