@@ -16,3 +16,7 @@
 ## Resources and Links
 
 * [Link to more useful links](https://github.com/SCCapstone/ErlangRouters/wiki/Links)
+
+## Vidal's Meeting Notes (TODO's)
+
+* [Vidal Meeting Notes](https://github.com/SCCapstone/ErlangRouters/wiki/Vidal-Meeting-Notes)
