@@ -1,9 +1,12 @@
-#3 - 9/24/14
+# 9/25/14
+We met today and discussed the problems that were talked about in our meeting with Dr. Vidal.  We said that each of us will try to make some erlang examples and post them on the git repo.  We discussed trying to figure out what exactly our client wants and try to get some specifics from him.  
+
+# 9/24/14
 Tonight I read through some of Learn You Some Erlang.  I messed around with some of the examples from Learn You Some Erlang in the compiler.  I also briefly read some about Cowboy, which is a small, fast, and modular HTTP server written in Erlang.  From my reading I am gaining a better understanding of the different functions of Erlang.
 
-#2 - 9/19/14
+# 9/19/14
 Earlier in the week my team met with our client.  I could not be there because I had class.
 We had our weekly meeting on Friday this week because we couldn't all meet on Thursday.  In this meeting we came up with our project description and decided on what each of us needs to research for our next meeting.
 
-#1 - 9/11/14
+# 9/11/14
 This is my first log and there isn't much to report except that my group has now met twice.  Once last Friday and today where we discussed what time we can meet with Professor Vidal.  Thursdays at 6pm is our regular meeting times for discussion.  We have emailed our customer and he is currently in Germany and will get back with us when he returns to the US.  He told us to start checking out Erlang and I have tried some basic Erlang tutorials and plan on checking out some more.
