@@ -1,3 +1,8 @@
+#### **[Log Entry #8]** September 25th, 2014;
+In preparation for today's meeting, I researched edoc, a documentation tool for Erlang that functions similarly to javadoc, automatically genereating different levels of documentation based on how code is 'tagged'. It appears to be useable through rebar. I will post an example of edoc (through rebar) at some point to demonstrate. 
+
+***
+
 ####  **[Log Entry #7]** September 19th, 2014;
 We postponed our meeting to 4:30 Friday, today. We examined the various erlang utilities provided by our client, and doled our specific research goals for everyone in the group. I also drafted and initial project description, which would later be completely expanded and modified by our client. We now understand the project on a much finer level of detail. 
 
