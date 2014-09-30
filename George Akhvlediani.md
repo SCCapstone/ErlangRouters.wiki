@@ -1,3 +1,8 @@
+#### **[Log Entry #9]** September 29th, 2014;
+Started most basic summation of problem, in preparation for mathematical model. No substantial insight yet, just getting some words up to build off of.
+
+***
+
 #### **[Log Entry #8]** September 25th, 2014;
 In preparation for today's meeting, I researched edoc, a documentation tool for Erlang that functions similarly to javadoc, automatically genereating different levels of documentation based on how code is 'tagged'. It appears to be useable through rebar. I will post an example of edoc (through rebar) at some point to demonstrate. 
 
