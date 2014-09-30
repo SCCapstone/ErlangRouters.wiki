@@ -4,6 +4,8 @@ Given a multitude of clients, allocate clients in the same 'group' to the same s
 
 Ideally, avoid dividing groups between different servers.
 
+Re-balancing when a new server is introduced. 
+
 
 ***
 May belong in practical:
