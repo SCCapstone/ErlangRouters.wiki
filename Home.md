@@ -4,8 +4,8 @@
 ## Project Description
 
 * [Goals](https://github.com/SCCapstone/ErlangRouters/wiki/Project-Description)
-* * [Mathematical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Mathematical-Description)
-* * [Practical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Practical-Description)
+* [Mathematical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Mathematical-Description)
+* [Practical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Practical-Description)
 
 ## Personal Logs
 
