@@ -1,3 +1,6 @@
+### 10/01/2014
+Spent a couple more hours reading through LYSE. Also forked our repository to my user account and cloned it to my personal computer. I'll be adding some programs I've worked on in the next couple of days. Also did some research regarding the mathematical problem. Will discuss with the team tomorrow to see what they think.
+
 ### 9/23/2014
 Spent close to three hours this evening reading through Learn You Some Erlang and some links Drew provided for us. Along with LYSE, I also got more comfortable with using Rebar and EUnit. I read through some documentation on MQTT, a lightweight, M2M, internet of things connectivity protocol. Overall, I'm starting to get a better feel for coding simple applications in Erlang.
 
