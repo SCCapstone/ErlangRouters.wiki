@@ -1,3 +1,8 @@
+
+
+Going to draw a diagram or something, might be a much better way to explain this.
+
+
 Suppose there are a group of servers. [S]
 
 Given a multitude of clients, allocate clients in the same 'group' to the same server. [C], [G]
