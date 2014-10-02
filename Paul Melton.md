@@ -1,3 +1,6 @@
+# 10/2/14
+At our weekly meeting we further discussed what our mathematical model for our problem should be and we also emailed Drew again to find out more information on the specifics of the problem and when we could meet with him again.  I also downloaded git for my desktop so I can start playing around with cloning the repos and adding my own work to them.
+
 # 9/25/14
 We met today and discussed the problems that were talked about in our meeting with Dr. Vidal.  We said that each of us will try to make some erlang examples and post them on the git repo.  We discussed trying to figure out what exactly our client wants and try to get some specifics from him.  
 
