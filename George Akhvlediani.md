@@ -1,5 +1,5 @@
 #### **[Log Entry #10]** October 2nd, 2014;
-Implemented Rebar on my machine, did additional researched on Erlang. Primarily focused attention on Mathematical problem and how to depict it. Came up with the idea of diagramming it, suggested it at today's group meeting. We agreed to meet early next week to hash out the problems, hopefully with some visual representation. 
+Implemented Rebar on my machine, did additional researched on Erlang. Primarily focused attention on Mathematical problem and how to depict it, developed the descriptions a bit. Came up with the idea of diagramming it, suggested it at today's group meeting. We agreed to meet early next week to hash out the problems, hopefully with some visual representation. 
 
 ***
 
