@@ -1,3 +1,11 @@
+## Oct 3, 2014
+
+* Talked to my Math professor to get a better understanding of the mathematical perspective of the problem.
+* Need to discuss this with the team -- see what they think.
+* Need to figure out with the client as to what takes precedence:
+  1. do we minimize overall communication between the servers
+  2. do we focus on distributing load over the servers
+
 ## Sept 19, 2014
 
 * Contacted Drew (our client) for a better understanding of the project goals and deliverables.
