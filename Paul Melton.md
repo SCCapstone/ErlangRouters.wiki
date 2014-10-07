@@ -1,3 +1,6 @@
+# 10/7/14
+We had a group meeting this morning to discuss the mathematical description to our problem where we came up with a few models to represent the problem.  We also came up with some potential solutions.
+
 # 10/2/14
 At our weekly meeting we further discussed what our mathematical model for our problem should be and we also emailed Drew again to find out more information on the specifics of the problem and when we could meet with him again.  I also downloaded git for my desktop so I can start playing around with cloning the repos and adding my own work to them.
 
