@@ -18,6 +18,7 @@
 ## Resources and Links
 
 * [Link to more useful links](https://github.com/SCCapstone/ErlangRouters/wiki/Links)
+* [Real World Examples](https://github.com/SCCapstone/ErlangRouters/wiki/Real-World-Examples)
 
 ## Vidal's Meeting Notes (TODO's)
 
