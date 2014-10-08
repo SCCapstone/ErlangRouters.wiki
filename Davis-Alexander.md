@@ -1,3 +1,12 @@
+## Oct 8, 2014
+
+* Discussed mathematical model with Prof Vidal and the rest of the team.
+* We will focus on our primary issue - that is minimizing the overall communication between servers.
+* At this time - load-balancing is NOT a priority.
+* Next steps :+1: Look at creating an algorithm 
+             :+1: Creating a simulator to test algorithm 
+             :100: "The main deliverable for this team will be a simulation, in Erlang." ~ Vidal's notes.
+
 ## Oct 3, 2014
 
 * Talked to my Math professor to get a better understanding of the mathematical perspective of the problem.
@@ -34,4 +43,3 @@
 
 * First meeting took place
 * Decided on meeting place and time, communication mode, team name, roles, etc.
-
