@@ -1,18 +1,20 @@
 ### Oct 8
 
+Good progress on setting up the mathematical description of the problem. 
 
-Define l[i][j] for different applications.
+You should talk to the client so you can define l[i][j] for different applications. For now, we have:
 
 l_ij(f) = number of groups that have members in both i and j (2. in paper)
 
 or 
 
-l_ij(f) = number of groups that have members in both i and j, multiplied(? or something) by the size of those groups.
+l_ij(f) = number of groups that have members in both i and j, multiplied(? or something) by the size of those groups. The idea is that in some cases there is a "master" client, so it would be better if there are many other clients from his group on his server, bad if the "master" is all alone in one server.
 
-A Solution: minimize the sum of l_ij(f) for all i,j pairs. This solution assumes infinite capacity. 
-Question: what's the algorithm that achieves a solution? Start greedy, 
+*The problem* is to minimize the sum of l_ij(f) for all i,j pairs. This solution assumes infinite capacity. 
 
-Program will be a simulation? 
+*Your Job* Find the algorithm that achieves a solution? Tip: start with a greedy strategy. That is, just place the next guy in the place that minimizes l_ij(f).
+
+The main deliverable for this team will be a simulation, in Erlang.
 
 TODO for next meeting:
 
