@@ -1,3 +1,25 @@
+### Oct 8
+
+
+Define l[i][j] for different applications.
+
+l_ij(f) = number of groups that have members in both i and j (2. in paper)
+
+or 
+
+l_ij(f) = number of groups that have members in both i and j, multiplied(? or something) by the size of those groups.
+
+A Solution: minimize the sum of l_ij(f) for all i,j pairs. This solution assumes infinite capacity. 
+Question: what's the algorithm that achieves a solution? Start greedy, 
+
+Program will be a simulation? 
+
+TODO for next meeting:
+
+1. Work on building a simulator. You should have an implementation in Erlang of actors sending/receiving messages, maybe groups?
+2. Better description of the problem. Cleanup.
+3. Keep working on algorithm. 
+
 ### Sep 24
 
 Team is researching and building load balancing algorithms for use with WebSocket, MQTT, and other protocols.
