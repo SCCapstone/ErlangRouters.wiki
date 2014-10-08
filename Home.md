@@ -6,6 +6,7 @@
 * [Goals](https://github.com/SCCapstone/ErlangRouters/wiki/Project-Description)
 * [Mathematical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Mathematical-Description)
 * [Practical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Practical-Description)
+* [Bin Packing Model](https://github.com/SCCapstone/ErlangRouters/wiki/Bin-Packing-Model)
 
 ## Personal Logs
 
