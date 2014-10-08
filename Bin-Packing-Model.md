@@ -23,4 +23,4 @@ What we need for this implementation:
   5. What groups should we split in order to see minimal server-to-server communication -- big, small, inactive?
   6. If we want to split by activity in the groups, how do we keep track of activity?
 
-#### H4 _Note_: The ideas compiled on this page were in part inspired by Prof. Eva Czabarka - Thank you so much for your time and patience. 
+#### _Note_: The ideas compiled on this page were in part inspired by Prof. Eva Czabarka - Thank you so much for your time and patience. 
