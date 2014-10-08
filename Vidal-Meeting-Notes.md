@@ -10,9 +10,9 @@ or
 
 l_ij(f) = number of groups that have members in both i and j, multiplied(? or something) by the size of those groups. The idea is that in some cases there is a "master" client, so it would be better if there are many other clients from his group on his server, bad if the "master" is all alone in one server.
 
-*The problem* is to minimize the sum of l_ij(f) for all i,j pairs. This solution assumes infinite capacity. 
+**The problem** is to minimize the sum of l_ij(f) for all i,j pairs. This solution assumes infinite capacity. 
 
-*Your Job* Find the algorithm that achieves a solution? Tip: start with a greedy strategy. That is, just place the next guy in the place that minimizes l_ij(f).
+**Your Job** Find the algorithm that achieves a solution? Tip: start with a greedy strategy. That is, just place the next guy in the place that minimizes l_ij(f).
 
 The main deliverable for this team will be a simulation, in Erlang.
 
