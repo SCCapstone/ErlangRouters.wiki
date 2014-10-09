@@ -1,3 +1,6 @@
+### 10/09/2014
+Past week has probably been the most productive week our team has had. Met with each other Tuesday to finalize the mathematical description of the problem. Met with Dr. Vidal on Wednesday to further discuss the mathematical problem. He's ok-ed that portion, so now we're to move on to starting on the simulation of the problem in Erlang. Dr. Vidal wants to see _something_ done for that for our next meeting on 10/22. As for me, I've been continuing to read through LYSE and this week, mostly, I've been researching published research papers on load balancing to get a better overall idea of the topic. We are going to meet with our client via Skype today.
+
 ### 10/01/2014
 Spent a couple more hours reading through LYSE. Also forked our repository to my user account and cloned it to my personal computer. I'll be adding some programs I've worked on in the next couple of days. Also did some research regarding the mathematical problem. Will discuss with the team tomorrow to see what they think.
 
