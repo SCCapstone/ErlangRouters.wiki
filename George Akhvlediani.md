@@ -1,3 +1,13 @@
+#### **[Log Entry #12]** October 9th, 2014;
+Further examined rebar. Had another meeting (we were all there) to discuss simulation and similar matters with client. Made a more immediate plan for moving forward, involving converging our Erlang investigation and beginning work on said simulation. Details forthcoming. 
+
+***
+
+#### **[Log Entry #11]** October 7th, 2014;
+We met to discuss out project, mostly the mathematical aspect of it, exchanging what we had investigated. I read up on our collected materials (as did everyone else) in preparation for Wednesday's readings. I also made some sketches of some of the diagrams we discussed to show Wednesday (the 8th), but they weren't necessary after all. I had forwarded pictures of these diagrams to everyone the night prior. They will also be uploaded to Github shortly.
+
+***
+
 #### **[Log Entry #10]** October 2nd, 2014;
 Implemented Rebar on my machine, did additional researched on Erlang. Primarily focused attention on Mathematical problem and how to depict it, developed the descriptions a bit. Came up with the idea of diagramming it, suggested it at today's group meeting. We agreed to meet early next week to hash out the problems, hopefully with some visual representation. 
 
