@@ -1,3 +1,6 @@
+# 10/14/14
+Graham and I worked on creating a simple client-server simulator.
+
 # 10/7/14
 We had a group meeting this morning to discuss the mathematical description to our problem where we came up with a few models to represent the problem.  We also came up with some potential solutions.
 
