@@ -1,3 +1,6 @@
+# 10/26/14
+We had our weekly group meeting today and we are further working on our simulator for our meeting with Vidal next Wednesday.
+
 # 10/14/14
 Graham and I worked on creating a simple client-server simulator.
 
