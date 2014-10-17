@@ -1,5 +1,5 @@
 #### **[Log Entry #13]** October 16th, 2014;
-Nothing specific to mention between this thursday and a week ago, but today we met to discuss incremental work plans to start building up our Erlang code into a functional simulator. A rudimentary makefile with rebar implementation is already on the repository, as well as the various folders appropriate for our project. I plan to work on this material Friday, notifying my team members it's safe for them to make changes once I finish my part. That'll be our basic protocol, so that we don't overwrite each other's commits. 
+Nothing specific to mention between this thursday and a week ago, but today we met to discuss incremental work plans to start building up our Erlang code into a functional simulator. A rudimentary makefile with rebar implementation is already on the repository, as well as the various folders appropriate for our project. I plan to work on this material Friday, notifying my team members that it's safe for them to make changes once I finish my part. That'll be our basic protocol, so that we don't overwrite each other's commits. 
 
 ***
 
