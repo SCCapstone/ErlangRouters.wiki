@@ -1,3 +1,16 @@
+## Oct 20, 2014
+
+* Created "Specific Description of Problem" in Wiki
+* Added visual aid to the page
+
+## Oct 16, 2014
+
+*  Met with team to discuss how to proceed with simulator.
+*  Looked at Getting Started with Erlang guide to some concurrency implementations.
+*  Ran a ping pong message transaction in Erlang 
+  * Ping sends message to pong, waits to receive.
+  * Pong receives msg.... sends msg to Ping... waits to receive.
+
 ## Oct 8, 2014
 
 * Discussed mathematical model with Prof Vidal and the rest of the team.
