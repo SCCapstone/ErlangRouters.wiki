@@ -1,3 +1,6 @@
+# 10/21/14
+We had our weekly meeting and we discussed more of what we are going to do with the simulator and how we are going to account for groups.
+
 # 10/26/14
 We had our weekly group meeting today and we are further working on our simulator for our meeting with Vidal next Wednesday.
 
