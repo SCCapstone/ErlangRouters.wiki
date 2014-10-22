@@ -13,6 +13,7 @@ Use built-in probability function to simulate how many messages clients send to 
 TODO:
 
 1. Keep building simulator....
+2. Look into visualization.
 
 ### Oct 8
 
