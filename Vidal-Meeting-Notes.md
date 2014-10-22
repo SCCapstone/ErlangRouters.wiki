@@ -1,3 +1,15 @@
+### Oct 22
+
+Every server holds some clients, each belongs to a group.
+
+The Master Server (MS) implements the algorithm (centralized solution). Tell new clients which server to go to, and move clients from one server to another when it determines its time.
+
+The Master Controller (MC) controls the simulation.
+
+Computation cost on the server goes up linearly? with number of clients on server. Thus, after some time the MS might decide to split a group.
+
+Use built-in probability function to simulate how many messages clients send to each other, and (maybe?) how many messages are sent based on messages received.
+
 ### Oct 8
 
 Good progress on setting up the mathematical description of the problem. 
