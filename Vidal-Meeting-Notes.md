@@ -10,6 +10,10 @@ Computation cost on the server goes up linearly? with number of clients on serve
 
 Use built-in probability function to simulate how many messages clients send to each other, and (maybe?) how many messages are sent based on messages received.
 
+TODO:
+
+1. Keep building simulator....
+
 ### Oct 8
 
 Good progress on setting up the mathematical description of the problem. 
