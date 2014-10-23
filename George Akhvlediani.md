@@ -1,3 +1,11 @@
+#### **[Log Entry #14]** October 20th, 2014;
+
+Implemented some basic framework for documentation, we can now generate documentation for the simulator. Look over things, got more familiar with Erlang and Erlang utilities. Met with everyone to prepare for Wednesday meeting on the 21st. I got this finished a little late, admittedly, but it didn't hurt anything. 
+
+***
+
+
+
 #### **[Log Entry #13]** October 16th, 2014;
 Nothing specific to mention between this thursday and a week ago, but today we met to discuss incremental work plans to start building up our Erlang code into a functional simulator. A rudimentary makefile with rebar implementation is already on the repository, as well as the various folders appropriate for our project. I plan to work on this material Friday, notifying my team members that it's safe for them to make changes once I finish my part. That'll be our basic protocol, so that we don't overwrite each other's commits. 
 
