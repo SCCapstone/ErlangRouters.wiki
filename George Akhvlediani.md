@@ -1,3 +1,11 @@
+#### **[Log Entry #15]** October 26th, 2014;
+
+Decided to do another read through Learn You Some Erlang, in preparation for working more directly with the language, as we are in the process of doing currently. 
+
+
+***
+
+
 #### **[Log Entry #14]** October 20th, 2014;
 
 Implemented some basic framework for documentation, we can now generate documentation for the simulator. Look over things, got more familiar with Erlang and Erlang utilities. Met with everyone to prepare for Wednesday meeting on the 21st. I got this finished a little late, admittedly, but it didn't hurt anything. 
