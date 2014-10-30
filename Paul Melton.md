@@ -1,3 +1,6 @@
+# 10/30/14
+At our weekly group meeting we had a skype meeting with Drew to discuss our simulator and further discuss the overall project in general.  We are working more on the simulator at the moment.
+
 # 10/21/14
 We had our weekly meeting and we discussed more of what we are going to do with the simulator and how we are going to account for groups.
 
