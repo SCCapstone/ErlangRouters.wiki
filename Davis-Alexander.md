@@ -1,3 +1,9 @@
+## Oct 30, 2014
+
+* Had Skype meeting with client and rest of the team.
+* Figured out Makefile config with Graham.
+* Need to build Functional Requirements doc.
+
 ## Oct 20, 2014
 
 * Created "Specific Description of Problem" in Wiki
