@@ -1,3 +1,4 @@
+![](MathErlang.jpg)
 
 ### Notes
 
