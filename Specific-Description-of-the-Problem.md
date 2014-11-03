@@ -1,4 +1,4 @@
-![](MathErlang.jpg)
+![](https://github.com/SCCapstone/ErlangRouters/blob/master/MathErlang.jpg)
 
 ### Notes
 
