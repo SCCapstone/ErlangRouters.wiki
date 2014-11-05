@@ -7,7 +7,7 @@ Finished initial revision of Mathematical description.
 
 #### **[Log Entry #16]** October 28th, 2014;
 
-Began a revision of our mathematical description. As a group we communicated with Drew and worked towards fleshing out the simulator.
+Began a revision of our mathematical description. As a group we communicated with Drew and worked towards fleshing out the simulator. That meeting was actually later in the week, but it doesn't really call for its own log entry.
 
 ***
 
