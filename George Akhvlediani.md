@@ -1,3 +1,17 @@
+#### **[Log Entry #17]** November  4th, 2014;
+
+Finished initial revision of Mathematical description.
+
+***
+
+
+#### **[Log Entry #16]** October 28th, 2014;
+
+Began a revision of our mathematical description. As a group we communicated with Drew and worked towards fleshing out the simulator.
+
+***
+
+
 #### **[Log Entry #15]** October 26th, 2014;
 
 Decided to do another read through Learn You Some Erlang, in preparation for working more directly with the language, as we are in the process of doing currently. 
