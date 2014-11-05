@@ -1,3 +1,6 @@
+# 11/5/14
+We had our biweekly meeting with Dr. Vidal today and he suggested we use d3 as a visual representation of our data.  I have had some previous experience with d3 and have been working through some ideas as to how we can incorporate d3 into our project. 
+
 # 10/30/14
 At our weekly group meeting we had a skype meeting with Drew to discuss our simulator and further discuss the overall project in general.  We are working more on the simulator at the moment.
 
