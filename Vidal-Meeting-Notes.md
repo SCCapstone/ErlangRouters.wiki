@@ -1,3 +1,18 @@
+### Nov 5
+
+[graphviz](http://en.wikipedia.org/wiki/Graphviz)
+
+[d3.js](http://d3js.org/)
+
+https://www.writelatex.com
+
+https://www.sharelatex.com
+
+"Mathematical Problem" should become "Functional Requirements".
+
+1. Start work on visualization
+2. Separate Monitor messages from Algorithm messages.
+
 ### Oct 22
 
 Every server holds some clients, each belongs to a group.
