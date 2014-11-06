@@ -1,3 +1,6 @@
+# 11/6/14
+At our weekly group meeting we were further discussing what to do about handling the load on each server and with each group.  I also showed the group some of the work I had previously done with d3 and some possible ways we can visualize our problem.
+
 # 11/5/14
 We had our biweekly meeting with Dr. Vidal today and he suggested we use d3 as a visual representation of our data.  I have had some previous experience with d3 and have been working through some ideas as to how we can incorporate d3 into our project. 
 
