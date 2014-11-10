@@ -1,3 +1,11 @@
+## Nov 6, 2014
+
+* Team meeting with Graham and Paul in attendance.
+* Discussed how client allocation on server should be randomized.
+* Tried to figure out cost function -- what needs to be spit out by the simulator.
+* George has taken over work on Functional Requirements documentation.
+* We need to find some time together to hack at the simulator and implement proposed changes.
+
 ## Oct 30, 2014
 
 * Had Skype meeting with client and rest of the team.
