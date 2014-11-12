@@ -1,3 +1,11 @@
+#### **[Log Entry #18]** November  11th, 2014;
+
+Made relative progress on Latex implementation of functional description. Determined work schedule with other group members.
+
+***
+
+
+
 #### **[Log Entry #17]** November  4th, 2014;
 
 Finished initial revision of Mathematical description.
