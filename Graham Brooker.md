@@ -1,3 +1,15 @@
+### 11/12/2014
+Completely forgot to update my log for the past two weeks, so I went ahead and did that. Also, after our team meeting tomorrow, we are going to discuss a time or two this weekend/early next week where we can all get together and finish up our simulator and continue working on our algorithm. In our team meeting tomorrow, we will focus on how we will implement d3. 
+
+### 11/6/2014
+Had a team meeting today and now I understand what we need to do to finish up our simulator. Our simulator will essentially spawn a certain number of servers, a certain number of clients, assign each server and each client its own group ID, and just add the clients to the servers in a random fashion until those servers are of full capacity. Our algorithm, which will most likely be a member of another Erlang module, will take care of moving those clients to different Server_PID's. 
+
+### 11/5/2014
+Met with Dr. Vidal today and discussed what we need to do within the next two weeks. We will work to finalize the mathematical description of our problem to make it more scholarly. George has the lead on that task. We will also look into using a visualization tool such as d3 to have a pretty graph of the client/server relationship that we are researching.
+
+### 10/27/2014
+Worked on Simulator to add a functionality where clients and servers now have their own respective group IDs. Will discuss with group to decide how we should move forward with adding a more robust group functionality.
+
 ### 10/18/2014
 Had a team meeting yesterday and discussed with the team what we needed to do to have a tangible simulator started by our next meeting with Dr. Vidal next week. Did some research and actually found an online lab for a computer science course in Erlang on how to create a very basic server/client simulation so I think we're going to use the concepts involved in that lab as our very bare foundation for the simulator that we will be building in this project. Also pushed a rebarized version of said simulator to our master repo. Will work more on the Makefile and other housekeeping things for our repo this weekend, probably Sunday. Overall, I'm happy with the progress that we're making, even though it's pretty clear that all four of us are super busy with all of the other things we're doing this semester.
 
