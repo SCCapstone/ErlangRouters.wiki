@@ -1,3 +1,6 @@
+# 11/13/14
+At our group meeting we further discussed how we should go about creating our simulator.  We talked about how to deal with the groups and servers and we will be meeting later in the week to continue coding the simulator.
+
 # 11/6/14
 At our weekly group meeting we were further discussing what to do about handling the load on each server and with each group.  I also showed the group some of the work I had previously done with d3 and some possible ways we can visualize our problem.
 
