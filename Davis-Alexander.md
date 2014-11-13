@@ -1,3 +1,9 @@
+## Nov 13, 2014
+
+* Met today with the group.
+* Talked about restructuring the organization of our modules to include an overseer, a simulator and then the algorithm module.
+* Scheduled to meet again on Sunday (11-14-2014) at 4 pm to hack at coding the ideas we discussed. 
+
 ## Nov 6, 2014
 
 * Team meeting with Graham and Paul in attendance.
