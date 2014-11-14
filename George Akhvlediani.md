@@ -1,6 +1,6 @@
 #### **[Log Entry #19]** November  14th, 2014;
 
-More work on Functional Requirements Doc, attempting to develop it into a relative summary of everything we've discusses thus far. Yesterday I met with the rest of group and discussed how we might develop the simulator in preparation for our group session Sunday.
+More work on Functional Requirements Doc, attempting to develop it into a relative summary of everything we've discussed thus far. Yesterday I met with the rest of group and discussed how we might develop the simulator in preparation for our group session Sunday.
 
 ***
 
