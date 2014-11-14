@@ -1,3 +1,11 @@
+#### **[Log Entry #19]** November  14th, 2014;
+
+More work on Functional Requirements Doc, attempting to develop it into a relative summary of everything we've discusses thus far. Yesterday I met with the rest of group and discussed how we might develop the simulator in preparation for our group session Sunday.
+
+***
+
+
+
 #### **[Log Entry #18]** November  11th, 2014;
 
 Made relative progress on Latex implementation of functional description. Determined work schedule with other group members.
