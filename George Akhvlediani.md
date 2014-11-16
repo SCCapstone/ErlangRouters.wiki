@@ -1,3 +1,10 @@
+#### **[Log Entry #20]** November  16th, 2014;
+
+Continuing to work on Functional Requirements documentation before our meeting today, we should be able to delete many of the loose pieces of problem analysis and thereby clean up our wiki.
+
+***
+
+
 #### **[Log Entry #19]** November  14th, 2014;
 
 More work on Functional Requirements Doc, attempting to develop it into a relative summary of everything we've discussed thus far. Yesterday I met with the rest of group and discussed how we might develop the simulator in preparation for our group session Sunday.
