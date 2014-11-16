@@ -1,3 +1,6 @@
+# 11/16/2014
+We met again today to work on getting our simulator ready.
+
 # 11/13/14
 At our group meeting we further discussed how we should go about creating our simulator.  We talked about how to deal with the groups and servers and we will be meeting later in the week to continue coding the simulator.
 
