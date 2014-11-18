@@ -1,6 +1,6 @@
 ## Nov 18, 2014
 
-* Simulator spawns x servers, and spans y clients ( x and y are user inputs).
+* Simulator spawns x servers, and spawns y clients ( x and y are user inputs).
 * Currently, we have a group restriction - clients are spawned with a random Group ID (value between 1 and 5)
 * George continues to work on the Functional Requirements ( we call it the 'PAPER' now)
 * We have yet to start working on the visual as Vidal suggested last meeting, that is currently our focus now -- figuring out the organization of the file that needs to be output and creating it.
