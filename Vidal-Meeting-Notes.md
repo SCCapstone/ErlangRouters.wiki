@@ -1,3 +1,9 @@
+### Nov 19
+
+Have simulator that spawns clients and servers, have another module separate from simulator that does the spawing. 
+
+December demo: the current scenario is good. For the demo it should be more dynamic: either new clients are added or clients move servers, they act. Write out a log file of events. Show some visualization of the events, by reading the log file and displaying it.
+
 ### Nov 5
 
 [graphviz](http://en.wikipedia.org/wiki/Graphviz)
