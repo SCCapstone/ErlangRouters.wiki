@@ -1,3 +1,6 @@
+### 11/19/2014
+Updated the simulator to include functionality for spawning multiple servers, as well as the initial assignment of clients to those servers this past week. Also created the module Overseer, which will take care of spawning the processes that will simulate and run the algorithm. Also commented those source files so anyone can take a look at our code and understand what's going on.
+
 ### 11/12/2014
 Completely forgot to update my log for the past two weeks, so I went ahead and did that. Also, after our team meeting tomorrow, we are going to discuss a time or two this weekend/early next week where we can all get together and finish up our simulator and continue working on our algorithm. In our team meeting tomorrow, we will focus on how we will implement d3. 
 
