@@ -1,7 +1,7 @@
 ## Nov 24, 2014
 
 * Simulator is up and running.
-* Create Visualization in progress -- need to "writer program" to output to CSV file.
+* Create Visualization in progress -- need to make "writer program" to output to CSV file.
 * Next Steps: Take first shot at algorithm to minimize communication between servers.
 * Next Steps: Create visualization step for "after runnning algo"
 * Next steps: Prep for demo scheduled Dec 6.
