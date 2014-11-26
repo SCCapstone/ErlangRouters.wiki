@@ -1,4 +1,11 @@
-## Nov 24, 2014
+## Nov 25, 2014
+
+* Simulator up and running.
+* Program spits out "before.csv" to create visual for 100 clients, 10 servers, 7 groups.
+* Next Step: Create basic algorithm to minimize communication between servers + test.
+* Next Step: Spit out "after.csv" to show effect of running algorithm.
+
+## Nov 21, 2014
 
 * Simulator is up and running.
 * Create Visualization in progress -- need to make "writer program" to output to CSV file.
