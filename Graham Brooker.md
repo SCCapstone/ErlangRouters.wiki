@@ -1,3 +1,6 @@
+### 11/29/2014
+Since my last edit, I made drastic changes to the overseer class. Now, the overseer keeps an orddict, or hash table, of all the servers with their {client_PID, group_ID} tuples. I added several functions to the overseer that takes care of printing the information in this orddict to a csv file that we will use in the presentation of our "prototype". I also began looking into how we can dynamically move the clients from one server to another. I believe that it will be the easiest for us to manipulate the data in the orddict using our algorithm, then running another process for the same client that pings the new server that it is assigned to. 
+
 ### 11/19/2014
 Updated the simulator to include functionality for spawning multiple servers, as well as the initial assignment of clients to those servers this past week. Also created the module Overseer, which will take care of spawning the processes that will simulate and run the algorithm. Also commented those source files so anyone can take a look at our code and understand what's going on.
 
