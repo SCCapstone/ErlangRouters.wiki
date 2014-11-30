@@ -1,3 +1,6 @@
+# 11/30/14
+We met together to discuss more on getting a visualization ready for our presentation and updating our simulator.
+
 # 11/16/2014
 We met again today to work on getting our simulator ready.
 
