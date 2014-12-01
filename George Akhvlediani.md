@@ -1,3 +1,23 @@
+#### **[Log Entry #21]** November  30th, 2014;
+
+We met once again, focused on 'rounding out' the remaining work necessary for Wednesday and Saturday (rest of the semester). We mostly worked on developing an Erlang-friendly implementation of the greedy algorithm, which attempts to reduce fragmentation in the laziest manner possible. I still need to 'finish' the math paper and the greedy code is still a little shy of our goals, but other than that we seem to agree that we've done everything we need to do for this semester. 
+
+***
+
+
+
+#### **[Log Entry #21]** November  25th, 2014;
+
+I did not really have an opportunity to do any additional work since Wednesday of last week, I had exams and papers that took priority until thanksgiving break. Today I finally returned to the project, as we began to develop a greedy algorithm and our method to visualize the output data. 
+
+***
+
+#### **[Log Entry #21]** November  18th, 2014;
+
+We met again in order to prepare for another meeting on Wednesday. Beyond discussing where we were and where to go next, I polished the math paper in preparation, just to get it ready for said meeting. We discussed how we might flesh out the simulator in heavy detail.
+
+***
+
 #### **[Log Entry #20]** November  16th, 2014;
 
 Continuing to work on Functional Requirements documentation before our meeting today, we should be able to delete many of the loose pieces of problem analysis and thereby clean up our wiki.
