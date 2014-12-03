@@ -1,3 +1,9 @@
+### Dec 3
+
+Demo: spawning actors, moving them to servers. Graph is generated from csv file which is written out by the program.
+
+Work on making this into a 10minute demo.
+
 ### Nov 19
 
 Have simulator that spawns clients and servers, have another module separate from simulator that does the spawing. 
