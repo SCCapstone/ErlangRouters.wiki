@@ -1,3 +1,9 @@
+## Dec 3, 2014
+
+* Program spits out "after.csv" to create second visual for after the greedy algo is implemented.
+* Prep for presentation on Saturday, December 6th.
+* Finals week (Dec 8th - Dec 13)
+
 ## Nov 25, 2014
 
 * Simulator up and running.
