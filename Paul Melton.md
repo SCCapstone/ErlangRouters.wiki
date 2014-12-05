@@ -1,3 +1,6 @@
+# 12/4/14
+We met as a group and worked on getting our presentation ready for Saturday.
+
 # 11/30/14
 We met together to discuss more on getting a visualization ready for our presentation and updating our simulator.
 
