@@ -9,6 +9,10 @@
 * [Practical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Practical-Description)
 * [Bin Packing Model](https://github.com/SCCapstone/ErlangRouters/wiki/Bin-Packing-Model)
 
+## Architecture
+
+* [Simulator](https://github.com/SCCapstone/ErlangRouters/wiki/Simulator-Architecture)
+
 ## Personal Logs
 
 * [Paul Melton](https://github.com/SCCapstone/ErlangRouters/wiki/Paul-Melton)
