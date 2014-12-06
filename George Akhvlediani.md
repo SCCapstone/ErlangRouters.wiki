@@ -1,3 +1,16 @@
+#### **[Log Entry #23]** December 4th, 2014;
+
+We met today to prepare our presentation. I created and drafted a shared power-point that we then evaluated and edited as a group. 
+
+***
+
+
+#### **[Log Entry #22]** December 2nd, 2014;
+
+One last meeting before Wednesday to verify everything accomplished thus far.
+
+***
+
 #### **[Log Entry #21]** November  30th, 2014;
 
 We met once again, focused on 'rounding out' the remaining work necessary for Wednesday and Saturday (rest of the semester). We mostly worked on developing an Erlang-friendly implementation of the greedy algorithm, which attempts to reduce fragmentation in the laziest manner possible. I still need to 'finish' the math paper and the greedy code is still a little shy of our goals, but other than that we seem to agree that we've done everything we need to do for this semester. 
