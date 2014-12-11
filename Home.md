@@ -4,9 +4,8 @@
 ## Project Description
 
 * [Goals](https://github.com/SCCapstone/ErlangRouters/wiki/Project-Description)
-* [Real-World Examples](https://github.com/SCCapstone/ErlangRouters/wiki/Specific-Description-of-the-Problem)
 * [Functional Requirements (Math document)](https://www.writelatex.com/read/tqndznjvbtfk)
-
+* [Real-World Examples](https://github.com/SCCapstone/ErlangRouters/wiki/Real-World-Examples)
 
 ## Architecture
 
