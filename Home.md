@@ -5,9 +5,8 @@
 
 * [Goals](https://github.com/SCCapstone/ErlangRouters/wiki/Project-Description)
 * [Specific Description of the Problem](https://github.com/SCCapstone/ErlangRouters/wiki/Specific-Description-of-the-Problem)
-* [Mathematical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Mathematical-Description)
-* [Practical Model](https://github.com/SCCapstone/ErlangRouters/wiki/Practical-Description)
-* [Bin Packing Model](https://github.com/SCCapstone/ErlangRouters/wiki/Bin-Packing-Model)
+* [Functional Requirements (Math document)](https://www.writelatex.com/read/tqndznjvbtfk)
+
 
 ## Architecture
 
