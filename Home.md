@@ -4,7 +4,7 @@
 ## Project Description
 
 * [Goals](https://github.com/SCCapstone/ErlangRouters/wiki/Project-Description)
-* [Specific Description of the Problem](https://github.com/SCCapstone/ErlangRouters/wiki/Specific-Description-of-the-Problem)
+* [Real-World Examples](https://github.com/SCCapstone/ErlangRouters/wiki/Specific-Description-of-the-Problem)
 * [Functional Requirements (Math document)](https://www.writelatex.com/read/tqndznjvbtfk)
 
 
