@@ -1,3 +1,10 @@
+#### **[Log Entry #26]** January 15th, 2014;
+
+First group meeting of the year, met our new member, reintroduced the basic schematic.
+
+***
+
+
 #### **[Log Entry #25]** December 4th, 2014;
 
 We met today to prepare our presentation. I created and drafted a shared power-point that we then evaluated and edited as a group. 
