@@ -1,3 +1,6 @@
+# 1/19/14
+We met a few days just to get our new group member, Joe, acclimated with what our project is, what we have so far, and what our problem is that we are attempting to solve. 
+
 # 12/4/14
 We met as a group and worked on getting our presentation ready for Saturday.
 
