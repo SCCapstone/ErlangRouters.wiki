@@ -1,4 +1,7 @@
-# 1/19/14
+# 1/22/15
+We chatted via skype with our client, Drew Varner, and he discussed with us what we will be working on this semester and how we should layout our github repo.
+
+# 1/19/15
 We met a few days just to get our new group member, Joe, acclimated with what our project is, what we have so far, and what our problem is that we are attempting to solve. 
 
 # 12/4/14
