@@ -1,4 +1,9 @@
-#### **[Log Entry #26]** January 15th, 2014;
+#### **[Log Entry #27]** January 20th, 2015;
+
+Met with Joe and helped him access Github and clone the repository on his respective machine. 
+
+
+#### **[Log Entry #26]** January 15th, 2015;
 
 First group meeting of the year, met our new member, reintroduced the basic schematic.
 
