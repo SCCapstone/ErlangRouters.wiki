@@ -1,0 +1,1 @@
+Met with our client during our team's last meeting, to get an understanding on how we should proceed for this semester. Continuing to learn the Erlang language.
