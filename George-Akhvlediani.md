@@ -1,7 +1,15 @@
+#### **[Log Entry #28]** January 22nd, 2015;
+
+Had another meeting with entire group today. Uploaded most recent version of Functional Requirements paper and helped restructure the repository towards full blown development. 
+
+***
+
+
 #### **[Log Entry #27]** January 20th, 2015;
 
 Met with Joe and helped him access Github and clone the repository on his respective machine. 
 
+***
 
 #### **[Log Entry #26]** January 15th, 2015;
 
