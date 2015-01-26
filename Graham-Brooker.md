@@ -1,3 +1,6 @@
+### 1/25/2015
+We've been catching Joe up to speed, our new group member. We also met with our client over Skype this past Thursday to discuss our short-term goals for this semester. I've started working on tweaking our Greedy algorithm so it accounts for the local aspects of every server in the cluster, not just the first one.
+
 ### 12/5/2014
 Guess this will be my last entry of the semester. Met as a team yesterday and made our slides for the demo. Also made some last minute changes to our code (namely, added a lot of documentation and made it so the overseer moves the csv files to the ../../visualization/D3/ directory). It looks like we are good to go for the presentation/demo tomorrow.
 
