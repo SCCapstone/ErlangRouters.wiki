@@ -1,6 +1,6 @@
 #### **[Log Entry #28]** January 22nd, 2015;
 
-Had another meeting with entire group today. Uploaded most recent version of Functional Requirements paper and helped restructure the repository towards full blown development. 
+Had another meeting with entire group today. Skyped with the client. I uploaded the most recent version of Functional Requirements paper and helped restructure the repository towards full blown development. 
 
 ***
 
