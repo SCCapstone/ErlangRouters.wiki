@@ -1,3 +1,13 @@
+### Jan 28
+
+Joe, new guy.
+
+for next meeting:
+* readup and install EUnit
+* cleanup issues, add new ones.
+* Joe can run project code
+* demo
+
 ### Dec 3
 
 Demo: spawning actors, moving them to servers. Graph is generated from csv file which is written out by the program.
