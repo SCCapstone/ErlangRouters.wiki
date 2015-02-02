@@ -1,4 +1,4 @@
-#### **[Log Entry #29]** January 26nd, 2015;
+#### **[Log Entry #29]** January 26th, 2015;
 
 Helped Joe with some of the nuances of Github & our repository. Began reading up on Travis CI. 
 
