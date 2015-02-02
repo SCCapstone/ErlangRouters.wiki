@@ -1,3 +1,10 @@
+#### **[Log Entry #29]** January 26nd, 2015;
+
+Helped Joe with some of the nuances of Github & our repository. Began reading up on Travis CI. 
+
+***
+
+
 #### **[Log Entry #28]** January 22nd, 2015;
 
 Had another meeting with entire group today. Skyped with the client. I uploaded the most recent version of Functional Requirements paper and helped restructure the repository towards full blown development. 
