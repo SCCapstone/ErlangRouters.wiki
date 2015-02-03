@@ -1,3 +1,6 @@
+# 1/3/15
+We met as a group today to discuss assigning issues to each other and where we should move on into testing. 
+
 # 1/22/15
 We chatted via skype with our client, Drew Varner, and he discussed with us what we will be working on this semester and how we should layout our github repo.
 
