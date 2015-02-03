@@ -1,4 +1,4 @@
-# 1/3/15
+# 2/3/15
 We met as a group today to discuss assigning issues to each other and where we should move on into testing. 
 
 # 1/22/15
