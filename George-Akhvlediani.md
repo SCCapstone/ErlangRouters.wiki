@@ -1,3 +1,10 @@
+#### **[Log Entry #30]** February 2nd, 2015;
+
+Discussed plans for out next meeting, division of labor, etc.
+
+***
+
+
 #### **[Log Entry #29]** January 26th, 2015;
 
 Helped Joe with some of the nuances of Github & our repository. Began reading up on Travis CI. 
