@@ -16,6 +16,7 @@
 * [Graham Brooker](https://github.com/SCCapstone/ErlangRouters/wiki/Graham-Brooker)
 * [George Akhvlediani](https://github.com/SCCapstone/ErlangRouters/wiki/George-Akhvlediani)
 * [Davis Alexander](https://github.com/SCCapstone/ErlangRouters/wiki/Davis-Alexander)
+* [Joe McDowell](https://github.com/SCCapstone/ErlangRouters/wiki/Joe-McDowell)
 
 
 ## Resources and Links
