@@ -1,6 +1,6 @@
 #### **[Log Entry #30]** February 2nd, 2015;
 
-Discussed plans for out next meeting, division of labor, etc.
+Discussed plans for our next internal group meeting, division of labor, etc.
 
 ***
 
