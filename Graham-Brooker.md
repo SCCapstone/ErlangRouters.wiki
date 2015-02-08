@@ -1,3 +1,6 @@
+### 2/8/2015
+I've made some conceptual progress on what needs to be accomplished for our greedy algorithm to work. In our last meeting as a group, we assigned each other issues that we hope to have mostly done by Tuesday. I will be focusing on the algorithm, as well as changing the directory of the d3 output in our source code.
+
 ### 1/25/2015
 We've been catching Joe up to speed, our new group member. We also met with our client over Skype this past Thursday to discuss our short-term goals for this semester. I've started working on tweaking our Greedy algorithm so it accounts for the local aspects of every server in the cluster, not just the first one.
 
