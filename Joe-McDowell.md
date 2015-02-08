@@ -1,5 +1,9 @@
 Joe's log.
 
+
+# February 8, 2015
+Meetings and training going well. Was able to run simulator. It appears all that needs to be done at this point is finishing up reading on the Erlang language and preparing to assist the team with development.
+
 # January 25, 2015
 This week we met with our client and got some advice on how to proceed. My main task continues to be getting to know Erlang and the development environment.
 
