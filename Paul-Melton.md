@@ -1,3 +1,6 @@
+# 2/10/15
+I got user input working in the overseer module and we had our weekly group meeting today.
+
 # 2/9/15
 I researched how to use eunit by reading some of Learn You Some Erlang.  I also wrote a Fibonacci function to test how to use eunit.  I'm still trying to figure out a way to incorporate it into our program.
 
