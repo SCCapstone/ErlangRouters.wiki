@@ -1,3 +1,11 @@
+#### **[Log Entry #31]** February 7th, 2015;
+
+Began work in issues in cooperation with group, as agreed upon earlier. I was assigned the issues of user input for both simulation parameters and eventually d3 visualization.  
+
+***
+
+
+
 #### **[Log Entry #30]** February 2nd, 2015;
 
 Discussed plans for our next internal group meeting, division of labor, etc.
