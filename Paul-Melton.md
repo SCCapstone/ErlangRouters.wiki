@@ -1,3 +1,6 @@
+# 2/9/15
+I researched how to use eunit by reading some of Learn You Some Erlang.  I also wrote a Fibonacci function to test how to use eunit.  I'm still trying to figure out a way to incorporate it into our program.
+
 # 2/3/15
 We met as a group today to discuss assigning issues to each other and where we should move on into testing. 
 
