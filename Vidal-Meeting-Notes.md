@@ -1,3 +1,21 @@
+### Feb 11
+
+Joe did not attend.
+
+Using dializer (static code analysis). Working on using EUnit. 
+
+Show simulator, balancing using Greedy algorithm, data is then shown on webpage.
+
+Add graph visualization? 
+
+Add/kill clients/server at runtime?
+
+For next meeting:
+
+* Add slider on time for the graph, so user can see how group allocation evolves over time.
+* Add limited capacity to servers.
+* Add second allocation algorithm: user chooses which one to run.
+
 ### Jan 28
 
 Joe, new guy.
