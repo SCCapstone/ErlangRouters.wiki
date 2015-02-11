@@ -1,3 +1,6 @@
+### 2/10/2015
+Closed some issues today and opened others. Main thing accomplished is the greedy algorithm seems to be working as it should. The next conceptual step is to take into account server capacity.
+
 ### 2/8/2015
 I've made some conceptual progress on what needs to be accomplished for our greedy algorithm to work. In our last meeting as a group, we assigned each other issues that we hope to have mostly done by Tuesday. I will be focusing on the algorithm, as well as changing the directory of the d3 output in our source code.
 
