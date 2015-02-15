@@ -1,5 +1,7 @@
 Joe's log.
 
+# February 15, 2015
+Continuing to learn Erlang and get up to speed with the rest of the team.
 
 # February 8, 2015
 Meetings and training going well. Was able to run simulator. It appears all that needs to be done at this point is finishing up reading on the Erlang language and preparing to assist the team with development.
