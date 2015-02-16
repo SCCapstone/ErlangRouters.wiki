@@ -1,3 +1,10 @@
+#### **[Log Entry #31]** February 10th, 2015;
+
+Worked towards the current issues. Paul ended up incidentally resolving the issue regarding user input for simulation, so I turned my focus to Eunit. We met today to determine our bearing for tomorrow's meeting, and assigned additional issues that have emerged from our work. Paul contacted Drew (I was cc'd) and we asked him to assist us in developing a meaningful EUnit implementation. 
+
+***
+
+
 #### **[Log Entry #31]** February 7th, 2015;
 
 Began work in issues in cooperation with group, as agreed upon earlier. I was assigned the issues of user input for both simulation parameters and eventually d3 visualization.  
