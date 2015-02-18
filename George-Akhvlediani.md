@@ -1,3 +1,9 @@
+#### **[Log Entry #33]** February 16th, 2015;
+
+I reorganized the mathematical document based in part on Vidal's advice from our last meeting, and in order to make room for discussion of other possible solutions and experimental data. 
+
+***
+
 #### **[Log Entry #32]** February 10th, 2015;
 
 Worked towards the current issues. Paul ended up incidentally resolving the issue regarding user input for simulation, so I turned my focus to Eunit. We met today to determine our bearing for tomorrow's meeting, and assigned additional issues that have emerged from our work. Paul contacted Drew (I was cc'd) and we asked him to assist us in developing a meaningful EUnit implementation. 
