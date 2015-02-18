@@ -1,3 +1,8 @@
+#### **[Log Entry #34]** February 18th, 2015;
+
+Began updating the README.md file. I will have to continue to work on as we continue to develop this project. It is not a 'finish-able' task, so to speak. At least not for now, while we're adding and modifying so many things. 
+***
+
 #### **[Log Entry #33]** February 16th, 2015;
 
 I reorganized the mathematical document based in part on Vidal's advice from our last meeting, and in order to make room for discussion of other possible solutions and experimental data. 
