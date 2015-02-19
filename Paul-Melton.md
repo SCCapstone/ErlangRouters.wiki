@@ -1,3 +1,6 @@
+# 2/19/15
+I worked on enhancing our visualization by adding a dropdown menu to select whether you want to what the servers look like before or after the algorithm instead of having two different files for before and after.  We also had our group meeting today where we discussed further issues that need to be adressed with the algorithm and the visualization.
+
 # 2/10/15
 I got user input working in the overseer module and we had our weekly group meeting today.
 
