@@ -1,3 +1,6 @@
+### 2/22/2015
+Been working on implementing server capacity to our simulation. This is turning out to be much more extensive than originally planned, which I guess is the nature of the beast. Looking to make some major progress by this Wednesday. There will probably be some major changes is our simulator and overseer modules.
+
 ### 2/10/2015
 Closed some issues today and opened others. Main thing accomplished is the greedy algorithm seems to be working as it should. The next conceptual step is to take into account server capacity.
 
