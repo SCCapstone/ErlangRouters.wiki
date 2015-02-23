@@ -1,5 +1,8 @@
 Joe's log.
 
+# February 22, 2015
+Worked with George on some algorithms for working with set values. Should have code ready to push to git by tomorrow.
+
 # February 15, 2015
 Continuing to learn Erlang and get up to speed with the rest of the team.
 
