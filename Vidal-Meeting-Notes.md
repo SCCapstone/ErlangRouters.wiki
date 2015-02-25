@@ -1,3 +1,16 @@
+### Feb 25
+
+Still working on adding limited capacity to server.
+
+Working on d3.js implementation of graphic visualization.
+
+for next meeting:
+
+* beta: 
+* Add slider on time for the graph, so user can see how group allocation evolves over time.
+* Add limited capacity to servers.
+* Add second allocation algorithm: user chooses which one to run.
+
 ### Feb 11
 
 Joe did not attend.
