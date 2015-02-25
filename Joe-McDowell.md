@@ -1,5 +1,8 @@
 Joe's log.
 
+#February 25, 2015
+Committed code yesterday. Had the team meeting with Dr. Vidal today.
+
 # February 22, 2015
 Worked with George on some algorithms for working with set values. Should have code ready to push to git by tomorrow.
 
