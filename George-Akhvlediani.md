@@ -1,3 +1,13 @@
+#### **[Log Entry #36]** February 22nd, 2015;
+
+Met with Joe, we went through some of the code in detail. Then we worked together on the first-worst algorithm, built out the logical structure of it.
+***
+
+#### **[Log Entry #35]** February 21st, 2015;
+
+Wrote a fragmentation calculation module to be used for our next algorithm (First-worst). Discussed general development plans etc (continuing from our Thursday meeting. 
+***
+
 #### **[Log Entry #34]** February 18th, 2015;
 
 Began updating the README.md file. I will have to continue to work on as we continue to develop this project. It is not a 'finish-able' task, so to speak. At least not for now, while we're adding and modifying so many things. Added some caveats to Math doc. 
