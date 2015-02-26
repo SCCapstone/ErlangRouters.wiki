@@ -1,3 +1,6 @@
+# 2/26/15
+I made a new version of our stacked bar chart visualization.  It now has buttons where you can switch between the data from the before.csv and the after.csv.  I am also working on making a version where the visualization dynamically changes between the CSVs.
+
 # 2/19/15
 I worked on enhancing our visualization by adding a dropdown menu to select whether you want to what the servers look like before or after the algorithm instead of having two different files for before and after.  We also had our group meeting today where we discussed further issues that need to be adressed with the algorithm and the visualization.
 
