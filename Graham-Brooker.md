@@ -1,5 +1,5 @@
 ### 3/2/2015
-Still working on the implementation of the newest version of our source code. The major change in philosophy in this version is the fact that there will be a spawned master_server that handles the communication between the client/server layer and load-balancing layer. The master_server actor, when spawned, will send/receive messages from the algorithmic functions and simulator functions so it can always keep the most recent/correct version of the server dictionary. 
+Still working on the implementation of the newest version of our source code. The major change in philosophy in this version is the fact that there will be a spawned master_server that handles the communication between the client/server layer and load-balancing layer. The master_server actor, when spawned, will send/receive messages from the algorithmic functions and simulator functions so it can always maintain the most recent/correct version of the server dictionary. 
 
 This implementation, along with the updated visualization provided by Paul and the new algorithm based on server fragmentation that George/Joe are working on, will be included in our 'Beta' release.
 
