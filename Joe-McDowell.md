@@ -1,5 +1,8 @@
 Joe's log.
 
+#March 3, 2015
+Met with the client yesterday, discussed the project.
+
 #February 25, 2015
 Committed code yesterday. Had the team meeting with Dr. Vidal today.
 
