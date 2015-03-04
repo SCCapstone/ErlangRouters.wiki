@@ -1,5 +1,5 @@
 # 3/4/15
-We will have our team meeting tomorrow, but I will not be able to attend since I will be out of town.  Since I'll be missing our meeting I will look over the code on my own and see what the rest of the group thinks needs to be done after they meet tomorrow.
+We will have our team meeting tomorrow, but I will not be able to attend since I will be out of town.  Since I'll be missing our meeting I will look over the code on my own and see what the rest of the group thinks needs to be done after they meet tomorrow.  Also, I will be doing minimal work on the project next week because I will be gone on vacation all of Spring break.
 
 # 2/26/15
 I made a new version of our stacked bar chart visualization.  It now has buttons where you can switch between the data from the before.csv and the after.csv.  I am also working on making a version where the visualization dynamically changes between the CSVs.
