@@ -1,6 +1,6 @@
 #### **[Log Entry #38]** March 5th, 2015;
 
-Met with group to discuss the work we need to accomplish before our next Wednesday meeting. Graham and Joe managed to meet with Drew Monday, and we have a better idea of what direction to develop in, as well as how we might do so. I am planning to develop more robust load & fragmentation checks to be used in more realistic algorithms (in which we may just want a 'good' configuration, or to free space on a server. I have already started outlining the logical syntax of these elements.
+Met with group to discuss the work we need to accomplish before our next Wednesday meeting. Graham and Joe managed to meet with Drew Monday, and we have a better idea of what direction to develop in, as well as how we might do so. I am planning to develop more robust load & fragmentation checks to be used in more realistic algorithms (in which we may just want a 'good' configuration, or to free space on an overloaded server). I have already started outlining the logical syntax of these elements.
 
 I also want to look into some sort of script/D3 means to render a radial diagram that would show every server as a node and their fragmentation as lines. 
 
