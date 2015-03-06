@@ -1,3 +1,10 @@
+#### **[Log Entry #38]** February 27th, 2015;
+
+Our plans to meet with Drew unfortunately feel through, so I focused on augmenting the algorithm (worst-first) that Joe and I had worked on prior, as there are some potential holes in the logic when capacity constrains reallocation. It's not a dire issue, as it's unlikely that the Naive-Greedy solution would operate any more efficiently under such circumstances, but there is a way to make it more robust.  
+
+***
+
+
 #### **[Log Entry #37]** February 24th, 2015;
 
 More clerical work regarding the documentation on the Latex document. 
