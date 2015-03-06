@@ -1,3 +1,9 @@
+#### **[Log Entry #37]** February 24th, 2015;
+
+More clerical work regarding the documentation on the Latex document. 
+***
+
+
 #### **[Log Entry #36]** February 22nd, 2015;
 
 Met with Joe, we went through some of the code in detail. Then we worked together on the first-worst algorithm, built out the logical structure of it.
