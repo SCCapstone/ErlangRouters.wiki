@@ -1,3 +1,6 @@
+### 3/8/2015
+Currently implementing ETS in my forked version of the repo. Will merge with this repo's master once the source code in my repo mimics what this version of the source code does. 
+
 ### 3/2/2015
 Still working on the implementation of the newest version of our source code. The major change in philosophy in this version is the fact that there will be a spawned master_server that handles the communication between the client/server layer and load-balancing layer. The master_server actor, when spawned, will send/receive messages from the algorithmic functions and simulator functions so it can always maintain the most recent/correct version of the server dictionary. 
 
