@@ -1,5 +1,8 @@
 Joe's log.
 
+# March 11, 2015
+Met with the team last night, in SWGN to go over the last bit of getting a beta together. Was tasked to work on the javascript portion of the project's visualization.
+
 #March 3, 2015
 Met with the client yesterday, discussed the project.
 
