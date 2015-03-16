@@ -1,3 +1,15 @@
+### 3/16/2015
+Working today on updating the documentation in overseer/simulator/greedy modules. Also looking into non-implementation housekeeping-type stuff, such as adding typespecs to our code and updating the makefile to increase functionality.
+
+### 3/11/2015
+Met with George regarding the firstworst algorithm. After ensuring that the firstworst algorithm was ready for beta release status, I added timing functionality for the firstworst algorithm using Erlang's now() function (identical to the timer I added to the greedy module) and also modified the overseer module to add a function call to the firstworst algorithm. Merged those modifications with the master.
+
+### 3/10/2015
+Merged a new version of our source code from my forked repo to this repo's master. The concise list of changes I made can be found on the merge request page for merge request #35. The changes I made included added functionality for storing clients/servers globally using an in-storage memory solution ETS. I also added functionality for server capacity. 
+
+### 3/9/2015
+Met with George and Joe regarding our beta release. Will meet back up with George Wednesday to ensure that I grasp the firstworst algorithm and what it is doing.
+
 ### 3/8/2015
 Currently implementing ETS in my forked version of the repo. Will merge with this repo's master once the source code in my repo mimics what this version of the source code does. 
 
