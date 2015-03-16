@@ -1,3 +1,27 @@
+#### **[Log Entry #41]** March 12th, 2015;
+
+Made some minor modifications to the README.md file. It occurs to me that we might want to make a separate tutorial for Erlang, in addition to one specifically for our project. 
+***
+
+
+
+
+
+#### **[Log Entry #40]** March 11th, 2015;
+
+Finally finished an initial release build First-worst algorithm today, I pushed it along with two other supporting modules after I had finished doing some preliminary documentation. I had met just with Graham today to discuss the integration of First-worst into the overseer, and simulation as a whole. 
+
+***
+
+
+
+#### **[Log Entry #39]** March 10th, 2015;
+
+I worked on the First-worst algorithm extensively. Later on I met with the rest of the group, we made some decisions regarding the protocols of the algorithms and how they must function, as our work had revealed several shortcomings in our initial scheme. We will need make significant revisions the Latex document, but we won't know what we need to change/add until we've made more progress with simulation and algorithm comparisons. 
+
+***
+
+
 #### **[Log Entry #38]** March 5th, 2015;
 
 Met with group to discuss the work we need to accomplish before our next Wednesday meeting. Graham and Joe managed to meet with Drew Monday, and we have a better idea of what direction to develop in, as well as how we might do so. I am planning to develop more robust load & fragmentation checks to be used in more realistic algorithms (in which we may just want a 'good' configuration, or to free space on an overloaded server). I have already started outlining the logical syntax of these elements.
