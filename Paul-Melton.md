@@ -1,3 +1,6 @@
+# 3/20/15
+Yesterday we had our first team meeting all together since before Spring Break.  We discussed what we will be doing for our next meeting with Vidal.  My objective is to update the visualization to factor for multiple csv's instead of just the two we are currently using.
+
 # 3/4/15
 We will have our team meeting tomorrow, but I will not be able to attend since I will be out of town.  Since I'll be missing our meeting I will look over the code on my own and see what the rest of the group thinks needs to be done after they meet tomorrow.  Also, I will be doing minimal work on the project next week because I will be gone on vacation all of Spring break.
 
