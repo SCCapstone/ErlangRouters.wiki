@@ -1,5 +1,8 @@
 Joe's log.
 
+# March 22, 2015
+Missed weekly meeting due to confliction with advisement appointment.
+
 # March 11, 2015
 Met with the team last night, in SWGN to go over the last bit of getting a beta together. Was tasked to work on the javascript portion of the project's visualization.
 
