@@ -1,3 +1,18 @@
+#### **[Log Entry #43]** March 23th, 2015;
+
+Returned to make some needed changes to the Latex document. The notation is in need of revision, and we have made fundamental changes in the basis of our algorithmic logic. 
+***
+
+
+
+
+#### **[Log Entry #42]** March 19th, 2015;
+
+Met with group to discuss plans for future meetings, Wednesday(demo), and what needs to be done by then. We were planning to do a meeting with our client Monday, but circumstances did not permit. 
+***
+
+
+
 #### **[Log Entry #41]** March 12th, 2015;
 
 Made some minor modifications to the README.md file. It occurs to me that we might want to make a separate tutorial for Erlang, in addition to one specifically for our project. 
