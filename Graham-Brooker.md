@@ -1,3 +1,9 @@
+### 3/22/2015
+Merged my latest commits in my fork with this master repo. The changes can be seen in merge requests #40 and #45. Also, we are going to meet as a group on 3/24 to work on some changes to the source code that need to be taken care of.
+
+### 3/19/2015
+Met with team today to discuss what we need to implement for our next meeting with Dr. Vidal, as well as what we want to accomplish by the end of the course (and beyond). Since I made a lot of architectural changes to the source code to make it so a lot of the simulation's functionality can be spawned as processes, I'm going to probably create another branch that alters the overseer such that five or six iterations of the load-balancing algorithm are ran and each of those results are printed to csv output. Moving forward, I'm also going to focus on making it so we have a robust log file that tells us everything we need to know about the simulation and also adding dialyzer typespecs to the code. Another task on my plate is to work on creating a health-check module that will be spawned at the start of the simulator and ensure that no server reaches a certain capacity threshold as clients are spawned.
+
 ### 3/16/2015
 Working today on updating the documentation in overseer/simulator/greedy modules. Also looking into non-implementation housekeeping-type stuff, such as adding typespecs to our code and updating the makefile to increase functionality.
 
