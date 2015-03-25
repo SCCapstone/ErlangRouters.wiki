@@ -1,3 +1,15 @@
+### March 25
+
+Second algorithm implemented.
+
+I will get some feedback from client on quality of software.
+
+Algorithms will be explained in paper, for final.
+
+For RC1:
+
+1. Write pages explaining what the project is, step-by-step instructions on how to run it.
+
 ### March 11
 
 Spring break, no meeting.
