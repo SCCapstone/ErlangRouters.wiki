@@ -1,3 +1,6 @@
+# 3/24/15
+Today I ran into some issues with my Ubuntu virtualbox, so I didn't do much work today.  Though, I did look into further enhancements for our visualization.
+
 # 3/20/15
 Yesterday we had our first team meeting all together since before Spring Break.  We discussed what we will be doing for our next meeting with Vidal.  My objective is to update the visualization to factor for multiple csv's instead of just the two we are currently using.
 
