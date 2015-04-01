@@ -1,5 +1,8 @@
 Joe's log.
 
+# April 1, 2015
+Met with the client yesterday and discussed plans for the final development of the project.
+
 # March 22, 2015
 Missed weekly meeting due to confliction with advisement appointment.
 
