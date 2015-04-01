@@ -1,3 +1,6 @@
+### 3/31/2015
+Published release candidate 1 for version 1.0.0 of our repo. The RC1 is available for QA group to begin testing our simulation. Before publishing the RC1, I made some changes to the simulator architecture page on our wiki and made some significant changes to README.md so the QA group will know what they need to know to understand the simulation/be able to run the simulation. I also added our names to the LICENSE.md file.
+
 ### 3/22/2015
 Merged my latest commits in my fork with this master repo. The changes can be seen in merge requests #40 and #45. Also, we are going to meet as a group on 3/24 to work on some changes to the source code that need to be taken care of.
 
