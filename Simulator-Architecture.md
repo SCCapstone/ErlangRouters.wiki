@@ -8,7 +8,7 @@ These outputs are used to compose a visualization a la D3. The current visualiza
 
 Currently, the simulator spawns a number of Servers depending on how many the user wishes to spawn.
 * They'll be in *listen* mode as long as the simulator is running, as they are spawned Erlang processes.
-* When the server receives a REQUEST message, it responds to the client with how many clients are on that server, if its state is not equal to the maximum Server Capacity (also selected by the user at the start of the simulation). That is, it tells each client the **HIT COUNT**. If the Server is full, it simply tells the client that it is full.
+* When the server receives a REQUEST message, it responds to the client with how many clients are on that server, if its state is not equal to the maximum server capacity (also selected by the user at the start of the simulation). That is, it tells each client the **HIT COUNT**. If the server is full, it simply tells the client that it is full.
 
 The simulator also spawns a certain number of clients that the user specifies at the start of the simulation.
 * Each client is assigned a group ID (random number between 1 and the number of groups that the user specifies).
