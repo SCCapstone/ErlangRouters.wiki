@@ -1,3 +1,11 @@
+#### **[Log Entry #44]** March 24th, 2015;
+
+Meet quickly with team to optimize dictionary upkeep in firstworst prior to our next meeting. 
+***
+
+
+
+
 #### **[Log Entry #43]** March 23th, 2015;
 
 Returned to make some needed changes to the Latex document. The notation is in need of revision, and we have made fundamental changes in the basis of our algorithmic logic. 
