@@ -17,7 +17,7 @@ The simulator also spawns a certain number of clients that the user specifies at
 
 After the clients are spawned, the load-balancing algorithm specified by the user at the start of the simulation is run to move clients in a way such that the amount of inter-server communication between clients of the same group is decreased. 
 
-The results are printed to .csv output for the D3 visualization piece of the simlation (as per the discussion above).
+The results are printed to .csv output for the D3 visualization piece of the simulation (as per the discussion above).
 
 
 
