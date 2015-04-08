@@ -1,3 +1,15 @@
+### April 8
+
+Work on updating paper.
+
+For next meeting:
+
+1. Work on slides explaining how algorithm works.
+2. The video should include an explanation of the algorithm, and then show the results of running the program.
+3. Have website, with video and paper.
+4. Have draft revision of paper by next meeting.
+
+
 ### March 25
 
 Second algorithm implemented.
