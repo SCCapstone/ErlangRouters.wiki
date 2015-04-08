@@ -1,6 +1,12 @@
+#### **[Log Entry #45]** April 1, 2015;
+
+Met once more with our client and discussed what it was that we need to do.
+***
+
+
 #### **[Log Entry #44]** March 24th, 2015;
 
-Meet quickly with team to optimize dictionary upkeep in firstworst prior to our next meeting. 
+Met quickly with team to optimize dictionary upkeep in firstworst prior to our next meeting. 
 ***
 
 
