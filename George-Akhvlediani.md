@@ -1,3 +1,9 @@
+#### **[Log Entry #46]** April 6-7, 2015;
+
+I spent these last two days refining and reorganizing the Latex paper. I still have a lot of work to do, but this should make the paper much easier to follow. 
+
+***
+
 #### **[Log Entry #45]** April 1, 2015;
 
 Met once more with our client and discussed what it was that we need to do.
