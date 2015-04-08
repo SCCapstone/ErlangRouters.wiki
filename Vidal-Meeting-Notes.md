@@ -1,6 +1,6 @@
 ### April 8
 
-Work on updating paper.
+Work on updating paper. Met with client.
 
 For next meeting:
 
