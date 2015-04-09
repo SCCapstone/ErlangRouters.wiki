@@ -1,3 +1,6 @@
+# 4/9/15
+Today we met as a group and discussed how we will go about making a website and video demoing our app.  We also discussed how we will go about doing QA for the AAVRAD group. 
+
 # 3/24/15
 Today I ran into some issues with my Ubuntu virtualbox, so I didn't do much work today.  Though, I did look into further enhancements for our visualization.
 
