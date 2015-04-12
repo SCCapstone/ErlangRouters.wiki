@@ -1,3 +1,6 @@
+### 4/12/2015
+Working on QA-ing the AAVRAD group's web application. We were first able to access the website (due to an error on their part) on roughly April 7th, so I'm guessing we'll have until around the 21st to finish QA-ing their stuff, although I'm looking to finish this task within the next couple of days. I'm also going to add typespecs for dialyzer to the functions that I have written and look into what a proper log file needs to contain.
+
 ### 3/31/2015
 Published release candidate 1 for version 1.0.0 of our repo. The RC1 is available for QA group to begin testing our simulation. Before publishing the RC1, I made some changes to the simulator architecture page on our wiki and made some significant changes to README.md so the QA group will know what they need to know to understand the simulation/be able to run the simulation. I also added our names to the LICENSE.md file.
 
