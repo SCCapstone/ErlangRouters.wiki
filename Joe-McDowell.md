@@ -1,5 +1,8 @@
 Joe's log.
 
+# April 13, 2015
+During the last couple of weeks, we will be focusing on presentation and the QA of another assigned project. The presentation includes refining the documentation, and developing a demonstration and instructional video for the project.
+
 # April 1, 2015
 Met with the client yesterday and discussed plans for the final development of the project.
 
