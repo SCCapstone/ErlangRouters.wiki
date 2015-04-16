@@ -1,3 +1,6 @@
+# 4/16/15
+We discussed what we will be doing for our video and website.  We will be doing our video on Sunday.
+
 # 4/9/15
 Today we met as a group and discussed how we will go about making a website and video demoing our app.  We also discussed how we will go about doing QA for the AAVRAD group. 
 
