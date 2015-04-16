@@ -1,3 +1,6 @@
+### 4/16/2015
+Met today as a group and have planned out the rest of the semester. The QA-ing of the AAVRAD group has been taken care of. We're meeting this Sunday to record the video to put on our git pages site. Paul's going to update the site to help explain the project. George is close to having a draft for the research paper. That will be embedded on the git pages site once we've revised it. We plan on finishing out the coding by the end of the last day of class, 4/27.
+
 ### 4/12/2015
 Working on QA-ing the AAVRAD group's web application. We were first able to access the website (due to an error on their part) on roughly April 7th, so I'm guessing we'll have until around the 21st to finish QA-ing their stuff, although I'm looking to finish this task within the next couple of days. I'm also going to add typespecs for dialyzer to the functions that I have written and look into what a proper log file needs to contain.
 
