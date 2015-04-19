@@ -1,3 +1,6 @@
+# 4/19/15
+Today we met at Swearingen to make our video for our project and I will take care of embedding the video on our webpage along with the math paper George has written.
+
 # 4/16/15
 We discussed what we will be doing for our video and website.  We will be doing our video on Sunday.
 
