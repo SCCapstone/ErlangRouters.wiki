@@ -1,5 +1,8 @@
 Joe's log.
 
+# April 19, 2015
+Spent a few hours with the team today, recording voice and footage of the simulation for the video manual. I've taken the files home to edit them into a full video. A rough draft is ready and is being distributed to the rest of the team.
+
 # April 13, 2015
 During the last couple of weeks, we will be focusing on presentation and the QA of another assigned project. The presentation includes refining the documentation, and developing a demonstration and instructional video for the project.
 
