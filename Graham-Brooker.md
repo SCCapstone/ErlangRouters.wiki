@@ -1,3 +1,6 @@
+### 4/20/2015
+Met with the group today and recorded my portion of the video that is going on the git pages site. Joe's taking care of putting our parts together into one document, and Paul's updating the git pages site. We'll send Dr. Vidal a link to this site today for the milestone.
+
 ### 4/16/2015
 Met today as a group and have planned out the rest of the semester. The QA-ing of the AAVRAD group has been taken care of. We're meeting this Sunday to record the video to put on our git pages site. Paul's going to update the site to help explain the project. George is close to having a draft for the research paper. That will be embedded on the git pages site once we've revised it. We plan on finishing out the coding by the end of the last day of class, 4/27.
 
