@@ -1,3 +1,6 @@
+# 4/20/15
+I just embedded the video we made explaining our program into our website and I also embedded our mathematical paper into our website.
+
 # 4/19/15
 Today we met at Swearingen to make our video for our project and I will take care of embedding the video on our webpage along with the math paper George has written.
 
