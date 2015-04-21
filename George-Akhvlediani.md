@@ -5,7 +5,7 @@ I developed images and slides descriving the process of the Worst-First allocati
 
 #### **[Log Entry #48]** April 16th, 2015;
 
-Make significant changes to the presentation and markup of the LateX paper, prior to our group meeting today, during which we planned our weekend activities.
+Made significant changes to the presentation and markup of the LateX paper(matrices & vectors) prior to our group meeting today, during which we planned our weekend activities.
 ***
 
 #### **[Log Entry #47]** April 12th, 2015;
