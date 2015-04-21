@@ -1,10 +1,25 @@
-#### **[Log Entry #46]** April 6-7, 2015;
+#### **[Log Entry #49]** April 19th, 2015;
+
+I developed images and slides descriving the process of the Worst-First allocation algorithm. Afterwards we met as a group and recorded our respective segments of our video demonstration. 
+***
+
+#### **[Log Entry #48]** April 16th, 2015;
+
+Make significant changes to the presentation and markup of the LateX paper, prior to our group meeting today, during which we planned our weekend activities.
+***
+
+#### **[Log Entry #47]** April 12th, 2015;
+
+Mork work on that Latex paper.
+***
+
+#### **[Log Entry #46]** April 6-7th, 2015;
 
 I spent these last two days refining and reorganizing the Latex paper. I still have a lot of work to do, but this should make the paper much easier to follow. 
 
 ***
 
-#### **[Log Entry #45]** April 1, 2015;
+#### **[Log Entry #45]** April 1st, 2015;
 
 Met once more with our client and discussed what it was that we need to do.
 ***
