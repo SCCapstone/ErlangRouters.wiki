@@ -1,3 +1,14 @@
+### April 22
+
+Todos from last meeting are done.
+
+Me: Contact Drew for feedback.
+
+Todo:
+
+* paper will need a Results section.
+* Conclusion section, by Wednesday demo.
+
 ### April 8
 
 Work on updating paper. Met with client.
