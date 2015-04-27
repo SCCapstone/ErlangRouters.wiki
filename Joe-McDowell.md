@@ -1,5 +1,8 @@
 Joe's log.
 
+# April 27, 2015
+Met with the team at Sweringen for the last time before the presentation. Going over last minute corrections and finalizing documents for grading. We are creating the slideshow for the presentation.
+
 # April 19, 2015
 Spent a few hours with the team today, recording voice and footage of the simulation for the video manual. I've taken the files home to edit them into a full video. A rough draft is ready and is being distributed to the rest of the team.
 
