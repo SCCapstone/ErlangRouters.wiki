@@ -1,3 +1,6 @@
+### 4/27/2015
+Added typespecs to the modules and close that respective issue. Also created a load_balancer behavior module that will be fully implemented once we discuss what callback functions should be utilized by every load_balancer algorithm. Some changes will need to be made to the two pre-existing algorithms to account for this behavior. Also, we're meeting as a group today to discuss what we can do to finish out the project before the version 1 release tonight, as well as what we need to accomplish for our demo.
+
 ### 4/20/2015
 Met with the group today and recorded my portion of the video that is going on the git pages site. Joe's taking care of putting our parts together into one document, and Paul's updating the git pages site. We'll send Dr. Vidal a link to this site today for the milestone.
 
