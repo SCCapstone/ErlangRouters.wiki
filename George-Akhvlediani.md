@@ -1,6 +1,17 @@
+#### **[Log Entry #51]** April 27th-28th, 2015;
+
+Spent these days polishing code and developing results data for final presentation.
+***
+
+
+#### **[Log Entry #50]** April 21st, 2015;
+
+Finally managed to complete a first draft of the LaTeX paper for the 22nd. 
+***
+
 #### **[Log Entry #49]** April 19th, 2015;
 
-I developed images and slides descriving the process of the Worst-First allocation algorithm. Afterwards we met as a group and recorded our respective segments of our video demonstration. 
+I developed images and slides describing the process of the Worst-First allocation algorithm. Afterwards we met as a group and recorded our respective segments of our video demonstration. 
 ***
 
 #### **[Log Entry #48]** April 16th, 2015;
