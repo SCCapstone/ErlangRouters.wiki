@@ -4,7 +4,7 @@
 ## Project Description
 
 * [Goals](https://github.com/SCCapstone/ErlangRouters/wiki/Project-Description)
-* [Functional Requirements (Math document)](https://www.writelatex.com/read/tqndznjvbtfk)
+* [Functional Requirements (LaTeX document)](https://www.writelatex.com/read/tqndznjvbtfk)
 
 ## Architecture
 
