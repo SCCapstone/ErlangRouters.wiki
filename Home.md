@@ -1,4 +1,4 @@
-#  Welcome to the ErlangRouters wiki!
+#Welcome to the ErlangRouters wiki!
 
 
 ## Project Description
